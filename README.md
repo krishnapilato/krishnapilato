@@ -29,12 +29,12 @@ Away from the keyboard I write, travel and listen to music — and I'm an aviati
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://krishnapilato.github.io/plico/"><img src="assets/pixelpaper.png" alt="PixelPaper for Android" width="100%" /></a>
+      <a href="https://krishnapilato.github.io/plico/"><img src="assets/plico.png" alt="Plico for Android" width="100%" /></a>
       <br /><br />
-      <h3><a href="https://github.com/krishnapilato/pixelpaper">Plico</a></h3>
+      <h3><a href="https://github.com/krishnapilato/plico">Plico</a></h3>
       <p>Every page you photograph, on one table, for Android 16 and later: no account, no cloud, and only the camera permission.</p>
       <p>Kotlin · Jetpack Compose</p>
-      <p><a href="https://krishnapilato.github.io/pixelpaper/">Live</a> · <a href="https://github.com/krishnapilato/pixelpaper">Code</a></p>
+      <p><a href="https://krishnapilato.github.io/plico/">Live</a> · <a href="https://github.com/krishnapilato/plico">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://krishnapilato.github.io/cherubini-digital-edition/"><img src="https://krishnapilato.github.io/cherubini-digital-edition/og-image.png" alt="Vocabolario Cherubini digital edition" width="100%" /></a>
