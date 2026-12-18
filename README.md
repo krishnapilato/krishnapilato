@@ -2,6 +2,8 @@
 
 F U L L&nbsp;&nbsp;S T A C K&nbsp;&nbsp;D E V E L O P E R
 
+Product, Design UI & UX
+
 Pavia, Italy
 
 <br />
@@ -9,6 +11,8 @@ Pavia, Italy
 Born in Bengaluru, raised in Italy.
 
 I build enterprise applications with Java and Spring Boot, .NET and C#, and Angular and TypeScript. Five years across public transport, banking, energy, automotive R&D, insurance and pharmaceuticals. Today I'm a consultant at ATM, Milan's public transport company.
+
+I start from the functional requirements. I then sketch the architecture and the interface on paper, and refine the design in Figma. I choose the tools and technologies that fit each project.
 
 Away from the keyboard I write, travel and listen to music — and I'm an aviation enthusiast with a private pilot licence on my horizon.
 
