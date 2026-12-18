@@ -32,15 +32,33 @@ Away from the keyboard I write, travel and listen to music — and I'm an aviati
       <a href="https://krishnapilato.github.io/plico/"><img src="assets/plico.png" alt="Plico for Android" width="100%" /></a>
       <br /><br />
       <h3><a href="https://github.com/krishnapilato/plico">Plico</a></h3>
-      <p>Every page you photograph, on one table, for Android 16 and later: no account, no cloud, and only the camera permission.</p>
+      <p>An Android app for archivists who need strong privacy and security. It turns photos of pages into one PDF, on the device, with no account, no cloud and no internet permission.</p>
       <p>Kotlin · Jetpack Compose</p>
       <p><a href="https://krishnapilato.github.io/plico/">Live</a> · <a href="https://github.com/krishnapilato/plico">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://krishnapilato.github.io/cherubini-digital-edition/"><img src="https://krishnapilato.github.io/cherubini-digital-edition/og-image.png" alt="Vocabolario Cherubini digital edition" width="100%" /></a>
+      <a href="https://krishnapilato.github.io/bookshelf-demo/"><img src="assets/bookshelf.png" alt="Bookshelf library system" width="100%" /></a>
+      <br /><br />
+      <h3><a href="https://github.com/krishnapilato/bookshelf-demo">Bookshelf</a></h3>
+      <p>A library system built for a municipality, with a 3D shelf you can browse, a management application, and an Android app for scanning books by ISBN or cover.</p>
+      <p>SvelteKit · Three.js · Rust</p>
+      <p><a href="https://krishnapilato.github.io/bookshelf-demo/">Live</a> · <a href="https://github.com/krishnapilato/bookshelf-demo">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://krishnapilato.github.io/bimap/"><img src="assets/bimap.png" alt="BiMap heritage map" width="100%" /></a>
+      <br /><br />
+      <h3><a href="https://github.com/krishnapilato/bimap">BiMap</a></h3>
+      <p>Italian cultural heritage on one map, built from open data published by the Ministry of Culture.</p>
+      <p>Java · Spring Boot · Angular</p>
+      <p><a href="https://krishnapilato.github.io/bimap/">Live</a> · <a href="https://github.com/krishnapilato/bimap">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://krishnapilato.github.io/cherubini-digital-edition/"><img src="assets/cherubini.png" alt="Vocabolario Cherubini digital edition" width="100%" /></a>
       <br /><br />
       <h3><a href="https://github.com/krishnapilato/cherubini-digital-edition">Vocabolario Cherubini</a></h3>
-      <p>A searchable digital edition of Cherubini's 19th-century Milanese–Italian dictionary: 2,307 technical headwords, on the web and on the Windows desktop.</p>
+      <p>A digital edition of the technical entries in Cherubini's 19th-century Milanese–Italian dictionary, on the web and as an offline Windows app.</p>
       <p>React · TypeScript · JavaFX</p>
       <p><a href="https://krishnapilato.github.io/cherubini-digital-edition/">Live</a> · <a href="https://github.com/krishnapilato/cherubini-digital-edition">Code</a></p>
     </td>
