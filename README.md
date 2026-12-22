@@ -41,12 +41,12 @@ Away from the keyboard I write, travel and listen to music — and I'm an aviati
       <p><a href="https://krishnapilato.github.io/plico/">Live</a> · <a href="https://github.com/krishnapilato/plico">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://krishnapilato.github.io/bookshelf-demo/"><img src="assets/bookshelf.png" alt="Bookshelf library system" width="100%" /></a>
+      <a href="https://krishnapilato.github.io/bookshelf/"><img src="assets/bookshelf.png" alt="Bookshelf library system" width="100%" /></a>
       <br /><br />
-      <h3><a href="https://github.com/krishnapilato/bookshelf-demo">Bookshelf</a></h3>
+      <h3><a href="https://github.com/krishnapilato/bookshelf">Bookshelf</a></h3>
       <p>A library system built for a municipality, with a 3D shelf you can browse, a management application, and an Android app for scanning books by ISBN or cover.</p>
       <p>SvelteKit · Three.js · Rust</p>
-      <p><a href="https://krishnapilato.github.io/bookshelf-demo/">Live</a> · <a href="https://github.com/krishnapilato/bookshelf-demo">Code</a></p>
+      <p><a href="https://krishnapilato.github.io/bookshelf/">Live</a> · <a href="https://github.com/krishnapilato/bookshelf">Code</a></p>
     </td>
   </tr>
   <tr>
